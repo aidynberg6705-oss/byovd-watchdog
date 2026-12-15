@@ -2135,5 +2135,20 @@
       "removed": [],
       "status_changes": []
     }
+  },
+  {
+    "date": "15-12-2026",
+    "data": {
+      "added": [
+        {
+          "name": "ddcdrv.sys",
+          "hash": "fb43a64453283d1b236aff73f010b8f6106b971047313b9b4ebe925c4dd325a2",
+          "driver_id": "d208dd0e-f4f8-4dce-8324-4dbeb434108c",
+          "source": "loldrivers"
+        }
+      ],
+      "removed": [],
+      "status_changes": []
+    }
   }
 ]
